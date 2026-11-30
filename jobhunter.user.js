@@ -1148,8 +1148,8 @@
       <div id="jh-content"></div>
     </div>
     <div style="padding:8px 12px;border-top:1px solid #e0e6ec;font-size:11px;text-align:center;opacity:.7;">
-      Made with ❤️ by <a href="https://github.com/jimmytherat33" target="_blank" rel="noopener" style="color:#0a66c2;text-decoration:none;font-weight:600;">jimmytherat33</a>
-      <br/><a href="https://github.com/jimmytherat33" target="_blank" rel="noopener"><img src="https://github.com/jimmytherat33.png" width="24" height="24" style="border-radius:50%;margin-top:4px;" alt="jimmytherat33"/></a>
+      Made with ❤️ by <a href="https://github.com/EvanZim" target="_blank" rel="noopener" style="color:#0a66c2;text-decoration:none;font-weight:600;">EvanZim</a>
+      <br/><a href="https://github.com/EvanZim" target="_blank" rel="noopener"><img src="https://github.com/EvanZim.png" width="24" height="24" style="border-radius:50%;margin-top:4px;" alt="EvanZim"/></a>
     </div>`;
   document.body.appendChild(panel);
 

@@ -126,11 +126,11 @@ LinkedIn Hunter levels the playing field. Apply to 50 jobs in 10 minutes while o
 
 <p align="center">
   <a href="https://github.com/jimmytherat33">
-    <img src="https://github.com/jimmytherat33.png" width="50" height="50" style="border-radius:50%;" alt="jimmytherat33"/>
+    <img src="https://github.com/jimmytherat33.png" width="50" height="50" style="border-radius:50%;" alt="EvanZim"/>
   </a>
   <br/>
   <a href="https://github.com/jimmytherat33">
-    <img src="https://img.shields.io/badge/GitHub-jimmytherat33-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-EvanZim-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
 </p>
 
