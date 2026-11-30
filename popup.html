@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><style>
+  body{margin:0;width:300px;font:13px/1.45 -apple-system,Segoe UI,Arial,sans-serif;color:#1d2226;padding:12px;}
+  h3{margin:0 0 8px;font-size:15px;}
+  button{background:#0a66c2;color:#fff;border:0;border-radius:16px;padding:7px 12px;cursor:pointer;font-weight:600;margin:3px 3px 3px 0;}
+  button.gray{background:#e6ebf0;color:#1d2226;}
+  p{font-size:12px;color:#555;}
+  a{color:#0a66c2;}
+</style></head>
+<body>
+  <h3>JobHunter Assistant</h3>
+  <button id="open">Open Jobs tab</button>
+  <button class="gray" id="opts">How to use</button>
+  <p id="status">On a LinkedIn Jobs page, use the blue <b>Jobs</b> button at bottom-right to open the panel.</p>
+  <div id="help" style="display:none">
+    <p><b>1.</b> Search jobs on LinkedIn, then click <b>Scrape jobs</b> in the panel.</p>
+    <p><b>2.</b> Click <b>Score all</b> — high-risk listings get a red badge and reasons.</p>
+    <p><b>3.</b> Use <b>Apply-prep</b> to navigate and fill known fields. Submissions always require your click; drafts are never sent automatically.</p>
+    <p><b>4.</b> <b>Export CSV</b> gives you a spreadsheet of everything found.</p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

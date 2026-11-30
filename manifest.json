@@ -1,0 +1,33 @@
+{
+  "manifest_version": 2,
+  "name": "LinkedIn Hunter",
+  "version": "1.0.0",
+  "description": "LinkedIn Hunter - scrape, score fake/scam jobs, and batch-apply via Easy Apply",
+  "icons": {},
+  "permissions": [
+    "storage",
+    "tabs",
+    "*://www.linkedin.com/*"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.linkedin.com/jobs/*", "*://www.linkedin.com/job/*", "*://www.linkedin.com/search/*", "*://www.linkedin.com/feed/*", "*://www.linkedin.com/in/*", "*://www.linkedin.com/*"],
+      "js": ["jobhunter.user.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "browser_action": {
+    "default_title": "JobHunter Assistant",
+    "default_popup": "popup.html"
+  },
+  "applications": {
+    "gecko": {
+      "id": "jobhunter@local",
+      "strict_min_version": "115.0"
+    }
+  }
+}
