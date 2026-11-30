@@ -71,6 +71,7 @@
     descBadWords: '',
     minScore: 0,           // 0-100: hide jobs scoring below this
     hideFlagged: false,    // hide high-risk jobs from the list
+    onlyEasyApply: true,   // show only Easy Apply jobs
     appliedFilter: 'not',  // 'all' | 'applied' | 'not'
     fillUnknown: false,    // fill unrecognized fields with blank/0 placeholders
     pagesToScrape: 1,      // how many result pages to scrape
@@ -574,6 +575,7 @@
     if (bad.some(w => desc.includes(w))) return false;
     if (job.score !== null && job.score < (settings.minScore || 0)) return false;
     if (settings.hideFlagged && job.risk === 'high') return false;
+    if (settings.onlyEasyApply && !job.easyApply) return false;
     const af = settings.appliedFilter || 'not';
     if (af === 'applied' && !isApplied(job)) return false;
     if (af === 'not' && isApplied(job)) return false;
@@ -1144,6 +1146,10 @@
         <button data-tab="log">Log</button>
       </div>
       <div id="jh-content"></div>
+    </div>
+    <div style="padding:8px 12px;border-top:1px solid #e0e6ec;font-size:11px;text-align:center;opacity:.7;">
+      Made with ❤️ by <a href="https://github.com/jimmytherat33" target="_blank" rel="noopener" style="color:#0a66c2;text-decoration:none;font-weight:600;">jimmytherat33</a>
+      <br/><a href="https://github.com/jimmytherat33" target="_blank" rel="noopener"><img src="https://github.com/jimmytherat33.png" width="24" height="24" style="border-radius:50%;margin-top:4px;" alt="jimmytherat33"/></a>
     </div>`;
   document.body.appendChild(panel);
 
@@ -1331,6 +1337,7 @@
     <div class="jh-row"><label>Desc bad words</label><input type="text" id="s_bad" value="${esc(settings.descBadWords)}" placeholder="clearance, commission"></div>
     <div class="jh-row"><label>Min score</label><input type="number" id="s_min" min="0" max="100" value="${settings.minScore}"></div>
     <div class="jh-row"><label><input type="checkbox" id="s_hide" ${settings.hideFlagged ? 'checked' : ''}> Hide high-risk jobs</label></div>
+    <div class="jh-row"><label><input type="checkbox" id="s_easy" ${settings.onlyEasyApply ? 'checked' : ''}> Only Easy Apply jobs</label></div>
     <div class="jh-row"><label>Applied filter</label><select id="s_appliedfilter" style="width:auto;padding:3px 6px">
       <option value="all" ${settings.appliedFilter === 'all' ? 'selected' : ''}>All jobs</option>
       <option value="applied" ${settings.appliedFilter === 'applied' ? 'selected' : ''}>Applied</option>
@@ -1382,6 +1389,7 @@
       settings.descBadWords = $('#s_bad', root).value;
       settings.minScore = Number($('#s_min', root).value) || 0;
       settings.hideFlagged = $('#s_hide', root).checked;
+      settings.onlyEasyApply = $('#s_easy', root).checked;
       settings.appliedFilter = $('#s_appliedfilter', root).value;
       settings.pagesToScrape = Math.min(10, Math.max(1, Number($('#s_pages', root).value) || 1));
       settings.dailyCap = Math.min(150, Math.max(1, Number($('#s_cap', root).value) || 25));
