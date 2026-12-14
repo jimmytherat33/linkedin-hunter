@@ -74,7 +74,7 @@ Catches fake jobs automatically:
 ## <span style="color:#9b59b6">Install in 30 Seconds</span>
 
 ### Firefox
-1. Download [`linkedin-hunter-addon.zip`](https://github.com/jimmytherat33/linkedin-hunter/releases) from Releases
+1. Install [Agent Huang](https://github.com/jimmytherat33/agent-huang).
 2. Extract → Firefox → `about:debugging` → **Load Temporary Add-on** → select `manifest.json`
 
 ### Chrome
@@ -82,7 +82,7 @@ Catches fake jobs automatically:
 2. Extract → Chrome → `chrome://extensions` → **Developer mode** → **Load unpacked**
 
 ### Tampermonkey
-1. Install [Tampermonkey](https://www.tampermonkey.net/) → drag `jobhunter.user.js` → Install
+1.  Install [Agent Huang](https://github.com/jimmytherat33/agent-huang). Go to Scripts , +Add,  copy +paste `jobhunter.user.js` → save
 
 ---
 
